@@ -1,0 +1,32 @@
+table {
+    border: rgb(0, 255, 225) 2px solid;
+    width: 100%;
+}
+
+tr {
+    height: 100px;
+}
+
+td {
+    border: black 2px solid;
+}
+
+.header,
+.footer {
+    background-color: brown;
+    color: aliceblue;
+    font-size: 40px;
+}
+
+.body {
+    height: 300px;
+}
+
+.menu {
+    width: 15%;
+}
+
+/* .footer { 
+background-color: brown; 
+color: aliceblue; 
+font
